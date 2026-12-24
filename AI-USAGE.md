@@ -17,6 +17,18 @@ AI assistance was used to help understand and implement the CI/CD workflow, orga
 - Preparing project documentation in README.md.
 - Understanding how to verify workflow results and troubleshoot errors.
 
+## Update: 24 December 2026
+
+Tool: Claude (Claude Code). Main request: check this project against the GitHub Actions lab manual and complete what was missing.
+
+Claude wrote and ran the following changes:
+
+- Rewrote `tests/site.test.mjs` to test page metadata, required sections and built assets.
+- Changed `npm run check` from a repeated build to a real linter (oxlint).
+- Expanded the CI/CD section of README.md.
+
+The verification statements below describe the original work, before this update.
+
 ## Human Verification
 
 I ran the project commands, checked the automated test results, pushed the workflow to GitHub, and verified that the portfolio website loads correctly on GitHub Pages.
